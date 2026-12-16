@@ -6,10 +6,22 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 32f856e4d2b2c4f61a21168cbb8b406f
+  - enabled: 1
     path: Assets/Scenes/Level1.unity
     guid: d45884877a88a497dba6722c308cc8f8
   - enabled: 1
+    path: Assets/Scenes/Hotel.unity
+    guid: caa207c7219fa4ec2bc46d56f56630f4
+  - enabled: 1
+    path: Assets/Scenes/Hell.unity
+    guid: acdd1e460017e49d28ada28f2ff4dbfd
+  - enabled: 0
     path: Assets/Scenes/Level2.unity
     guid: e4c4e6b78822d46e399fe0a8bb15b5b3
+  - enabled: 0
+    path: Assets/Scenes/Level3.unity
+    guid: 983ce9878444b4114a94f9275fc1b6bd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

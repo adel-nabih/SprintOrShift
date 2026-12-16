@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a217d17b42b44c3380b52a163e289cf, type: 3}
+  m_Name: NightShift
+  m_EditorClassIdentifier: Assembly-CSharp::LevelTheme
+  displayName: NIGHT SHIFT
+  tagline: YOU'VE BEEN HERE BEFORE
+  style: 0
+  signStyle: 1
+  wallColor: {r: 0.86, g: 0.78, b: 0.5, a: 1}
+  wallSmoothness: 0.1
+  floorColor: {r: 0.66, g: 0.58, b: 0.38, a: 1}
+  floorSmoothness: 0.02
+  shiftWallColor: {r: 0.42, g: 0.36, b: 0.2, a: 1}
+  shiftWallGlow: {r: 0.35, g: 0.08, b: 0.02, a: 1}
+  waterColor: {r: 0.35, g: 0.8, b: 0.9, a: 0.5}
+  hasCeiling: 1
+  ceilingColor: {r: 0.82, g: 0.78, b: 0.6, a: 1}
+  ceilingLightColor: {r: 1, g: 0.95, b: 0.78, a: 1}
+  ceilingLightIntensity: 2.1
+  ceilingLightEvery: 2
+  flickerChance: 0.3
+  rimColor: {r: 0.32, g: 0.26, b: 0.1, a: 1}
+  neonColors:
+  - {r: 1, g: 0.2, b: 0.7, a: 1}
+  - {r: 0.2, g: 0.9, b: 1, a: 1}
+  neonDensity: 0
+  propDensity: 0.12
+  ambientColor: {r: 0.46, g: 0.41, b: 0.25, a: 1}
+  fogColor: {r: 0.45, g: 0.4, b: 0.22, a: 1}
+  fogDensity: 0.045
+  moonColor: {r: 1, g: 0.9, b: 0.7, a: 1}
+  moonIntensity: 0
+  flashlightColor: {r: 1, g: 0.96, b: 0.85, a: 1}
+  weather: 1
+  colorFilter: {r: 1, g: 0.95, b: 0.8, a: 1}
+  saturation: -12
+  contrast: 6
+  bloom: 0.7
+  vignette: 0.38
+  music: {fileID: 8300000, guid: d946b857dfa01495b950cac8d90c8eab, type: 3}
+  ambience: {fileID: 8300000, guid: acbd303b4a985429ea4af9474604cd03, type: 3}
+  ambienceVolume: 0.45
+  watcherPrefab: {fileID: 9057707297313823842, guid: 4b65417a4debf475fb6e521c205d9b28, type: 3}

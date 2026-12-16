@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8913956787761440164
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8707308581765839072}
+  - component: {fileID: 5428457542603871060}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8707308581765839072
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8913956787761440164}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5428457542603871060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8913956787761440164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81604e29251b947849c53f3c416b0656, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  mixer: {fileID: 24100000, guid: 4b4d408fa2a104f9a9b6f96bc444dfbe, type: 2}
+  musicGroup: {fileID: -40540401915861947, guid: 4b4d408fa2a104f9a9b6f96bc444dfbe, type: 2}
+  sfxGroup: {fileID: -2818728985923400437, guid: 4b4d408fa2a104f9a9b6f96bc444dfbe, type: 2}
+  menuMusic: {fileID: 8300000, guid: 6b243c7941dcb46c4a93a05b2062ee78, type: 3}
+  musicLevel: 0.7
+  crossfadeSeconds: 1.5
+  click: {fileID: 8300000, guid: f1d8590df61544c15a20c6430a35754f, type: 3}
+  flowTierUp: {fileID: 8300000, guid: 525fb0b8c0e084d19a72b0d867451ce2, type: 3}
+  lifeLost: {fileID: 8300000, guid: a32e898b2c15f44b8ba9d58add35bec4, type: 3}
+  screech: {fileID: 8300000, guid: 7c2cc9ebb448e47d3b6b8993bb64e458, type: 3}
+  levelComplete: {fileID: 8300000, guid: 2ab3e89c2cdae46a486bf444f6ecfc8d, type: 3}
+  gameOver: {fileID: 8300000, guid: 870e06176dfc645268c22ce120237f1f, type: 3}
+  victory: {fileID: 8300000, guid: fe63dc4e5829a46f6b7eb3b4a13823f8, type: 3}
+  wallSlam:
+  - {fileID: 8300000, guid: 0339894db75dd4f9c93efa6f0c3d0902, type: 3}
+  - {fileID: 8300000, guid: b277a8647c23649798b0d6966068cc86, type: 3}
+  - {fileID: 8300000, guid: 320fd4f45e4704b13a06141b08a4bccf, type: 3}
+  - {fileID: 8300000, guid: d3feffa87a90f45728d85050af7d503e, type: 3}
+  - {fileID: 8300000, guid: 96cbe6e90dfbf414a900d0150dfa5939, type: 3}
+  wallSink:
+  - {fileID: 8300000, guid: ecf0f2d1b62cc421bb6a4e34e90e7372, type: 3}
+  - {fileID: 8300000, guid: ef953aa04802344dab4165ffe1611ea2, type: 3}
+  - {fileID: 8300000, guid: 0b78f0f75e1694eacb0840f43252da99, type: 3}
+  - {fileID: 8300000, guid: 8876c8f91e132433d84b3ee2d05a2721, type: 3}
+  - {fileID: 8300000, guid: 44fee1a419f0749beac13a5385885ef0, type: 3}
+  propHit:
+  - {fileID: 8300000, guid: 4bfe612890c0e4e8a89f0ecdc5a7a0cd, type: 3}
+  - {fileID: 8300000, guid: 5dfe7c633dda04d3e9d6819013e2fe74, type: 3}
+  - {fileID: 8300000, guid: fe2d226b9dcf447d9bb1c324b28ba820, type: 3}
+  - {fileID: 8300000, guid: dcea83421252f44988859a2d9f420552, type: 3}
+  - {fileID: 8300000, guid: 0470590f9662b4c70b5309eff72f206c, type: 3}
+  - {fileID: 8300000, guid: c42fddfd63c474c9f8b0f4f920328a8b, type: 3}
+  - {fileID: 8300000, guid: 01e84e57d892243b09f698373903e08e, type: 3}
+  - {fileID: 8300000, guid: d43cbfee70c2744c7a95bd207bff3fd9, type: 3}
+  - {fileID: 8300000, guid: bc5db540310914407b22fde0eb6642ab, type: 3}
+  - {fileID: 8300000, guid: 352a9c95a6ef24e4891533d9ac523499, type: 3}
+  stepsHard:
+  - {fileID: 8300000, guid: d8343422b490a4b40ba501ea9bbb4f15, type: 3}
+  - {fileID: 8300000, guid: 27a6a336085c34ed38c69710ddcff0d6, type: 3}
+  - {fileID: 8300000, guid: 739d31e9776cb41929dac7215fd3a4e8, type: 3}
+  - {fileID: 8300000, guid: a06855255c3404c5a9a98820dd67f160, type: 3}
+  - {fileID: 8300000, guid: 804b8c2c69d764e7e9126546a4acdc6e, type: 3}
+  stepsSoft:
+  - {fileID: 8300000, guid: 6303520dfdfc44e9fb5098b31eec0e2b, type: 3}
+  - {fileID: 8300000, guid: 300b445f7a8a94c43a88da29464224f2, type: 3}
+  - {fileID: 8300000, guid: 98287856d661a408b9818973de66ca94, type: 3}
+  - {fileID: 8300000, guid: ee7161a1f07bc4464805a084f817de6f, type: 3}
+  - {fileID: 8300000, guid: 193a2ab4854924e758a819df212738fe, type: 3}
+  splashes:
+  - {fileID: 8300000, guid: b6442eadb03f14d3fa81a0cec8b1b850, type: 3}
+  - {fileID: 8300000, guid: 160e415d062ad4994a297999e9b54151, type: 3}
+  - {fileID: 8300000, guid: 446d5ba0c7e514955a94f101e505dc4a, type: 3}
+  heartbeat: {fileID: 8300000, guid: 05c23613a08064b74b4ab07e99917e61, type: 3}
+  whoosh: {fileID: 8300000, guid: 71473cfa73a75464eb13a39aded7a448, type: 3}
+  breathIn: {fileID: 8300000, guid: c40b799a0ca3e42ee948a9106a12c9fc, type: 3}
+  breathOut: {fileID: 8300000, guid: 73395a2ee9fb440d595becd2c47a63bf, type: 3}
+  watcherFreeze: {fileID: 8300000, guid: 07be346d7033045f588251409e447365, type: 3}

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a217d17b42b44c3380b52a163e289cf, type: 3}
+  m_Name: Hotel
+  m_EditorClassIdentifier: Assembly-CSharp::LevelTheme
+  displayName: THE HOTEL
+  tagline: CHECK-OUT IS NEVER
+  style: 3
+  signStyle: 3
+  wallColor: {r: 1, g: 0.95, b: 0.95, a: 1}
+  wallSmoothness: 0.15
+  floorColor: {r: 1, g: 1, b: 1, a: 1}
+  floorSmoothness: 0.05
+  shiftWallColor: {r: 0.28, g: 0.12, b: 0.16, a: 1}
+  shiftWallGlow: {r: 0.4, g: 0.03, b: 0.05, a: 1}
+  waterColor: {r: 0.35, g: 0.8, b: 0.9, a: 0.5}
+  hasCeiling: 1
+  ceilingColor: {r: 0.3, g: 0.22, b: 0.18, a: 1}
+  ceilingLightColor: {r: 1, g: 0.72, b: 0.42, a: 1}
+  ceilingLightIntensity: 1.7
+  ceilingLightEvery: 3
+  flickerChance: 0.5
+  rimColor: {r: 0.35, g: 0.2, b: 0.05, a: 1}
+  neonColors:
+  - {r: 1, g: 0.2, b: 0.7, a: 1}
+  - {r: 0.2, g: 0.9, b: 1, a: 1}
+  neonDensity: 0
+  propDensity: 0.38
+  ambientColor: {r: 0.2, g: 0.11, b: 0.08, a: 1}
+  fogColor: {r: 0.07, g: 0.03, b: 0.02, a: 1}
+  fogDensity: 0.06
+  moonColor: {r: 0.65, g: 0.7, b: 1, a: 1}
+  moonIntensity: 0
+  flashlightColor: {r: 1, g: 0.9, b: 0.75, a: 1}
+  weather: 1
+  colorFilter: {r: 1, g: 0.88, b: 0.76, a: 1}
+  saturation: -6
+  contrast: 14
+  bloom: 0.9
+  vignette: 0.48
+  music: {fileID: 8300000, guid: db99d975f5b8b4762b91e36fa6c00ce8, type: 3}
+  ambience: {fileID: 8300000, guid: e653fd1906ba6433499720a515c58b2b, type: 3}
+  ambienceVolume: 0.7
+  watcherPrefab: {fileID: 9057707297313823842, guid: 4b65417a4debf475fb6e521c205d9b28, type: 3}

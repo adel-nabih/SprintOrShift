@@ -46,7 +46,7 @@ public static class SubmissionTools
         string path = Path.Combine(SubmissionDir, "Build/SprintOrShift.app");
         var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
         {
-            scenes = new[] { "Assets/Scenes/Level1.unity", "Assets/Scenes/Level2.unity" },
+            scenes = new[] { "Assets/Scenes/MainMenu.unity", "Assets/Scenes/Level1.unity", "Assets/Scenes/Level2.unity" },
             locationPathName = path,
             target = BuildTarget.StandaloneOSX,
         });
@@ -76,10 +76,10 @@ public static class SubmissionTools
         canvas.renderMode = RenderMode.ScreenSpaceCamera;
         canvas.worldCamera = cam;
         canvas.planeDistance = 0.5f;
-        gm.stillnessOverlay.alpha = ui == "stillness" ? 0.85f : 0f;
-        gm.stillnessText.text = "DON'T STOP!\n<size=50%>0.6</size>";
-        gm.messageText.text = ui == "intro" ? $"{gm.levelTitle}\n<size=45%>{gm.levelSubtitle}</size>" : "";
-        gm.victoryPanel.SetActive(ui == "victory");
+        gm.ui.stillnessOverlay.alpha = ui == "stillness" ? 0.85f : 0f;
+        gm.ui.stillnessText.text = "DON'T STOP!\n<size=50%>0.6</size>";
+        gm.ui.messageText.text = ui == "intro" ? $"{gm.levelTitle}\n<size=45%>{gm.levelSubtitle}</size>" : "";
+        gm.ui.victoryPanel.SetActive(ui == "victory");
 
         Render(cam, Path.Combine(dir, name + ".png"), 1600, 900);
     }

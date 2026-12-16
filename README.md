@@ -8,43 +8,78 @@ A first-person maze runner where you cannot stop, and the maze changes behind yo
 
 ![Level 1 start](Submission/Screenshots/01_level1_start.png)
 
+## Set up after pulling
+
+You need **Git**, **Unity Hub** and Unity **6000.4.0f1**. It works on Mac and Windows.
+
+### First time
+
+1. **Install Unity 6000.4.0f1.** In Unity Hub, go to **Installs > Install Editor**. If that version isn't listed, get it from the [Unity download archive](https://unity.com/releases/editor/archive). Use this exact version, because a different one can change the project files for everyone. You don't need any extra modules.
+2. **Clone the repo:**
+   ```
+   git clone https://github.com/adel-nabih/SprintOrShift.git
+   ```
+3. **Add it to Unity Hub.** Choose **Add > Add project from disk** and pick the `SprintOrShift` folder, the one with `Assets`, `Packages` and `ProjectSettings` inside.
+4. **Open it and wait.** The first time takes several minutes while Unity downloads its packages and imports everything, so you need to be online. Later opens are much faster.
+5. **Open the menu scene.** In the Project window, double-click `Assets/Scenes/MainMenu.unity`. Unity starts on an empty scene, so nothing happens if you skip this.
+6. **Press Play**, then click in the Game view to capture the mouse.
+
+### Already have an old copy
+
+1. Save your work and close Unity.
+2. Run `git pull` in the project folder.
+3. Open the project again. Unity imports whatever changed.
+
+If git says your local changes would be overwritten, commit them or run `git stash` first, then pull again.
+
+### If something goes wrong
+
+| Problem | Fix |
+|---|---|
+| Play shows an empty scene | Open `Assets/Scenes/MainMenu.unity` first |
+| Package errors on first open | Check your internet connection, then close and reopen the project |
+| Everything is pink, or there are errors that make no sense | Close Unity, delete the `Library` folder and reopen. Unity rebuilds it |
+| "Missing script" on an object | A `.meta` file wasn't committed. Ask whoever pushed last to add it |
+| Unity Hub asks to change the version | Say no and install 6000.4.0f1 |
+
+### Working together
+
+- **Pull before you start, and push when you finish.**
+- **Don't edit the same scene at the same time.** Git can't merge scenes well, so agree who has which one.
+- **Always commit `.meta` files** with the files they belong to.
+- **Move or rename files inside Unity**, not in Finder or File Explorer.
+- **Change levels in the builder, not by hand.** The menu item **Sprint or Shift > Rebuild Prefabs + Scenes** remakes every scene from text maps and overwrites manual edits.
+
+## Find your way around the code
+
+Start with [CODE_MAP.md](CODE_MAP.md). It explains the 6 core scripts, gives one line on each other script, and answers likely questions. [SETUP_GUIDE.md](SETUP_GUIDE.md) is the detailed guide to the first two-level version, so some of its names and numbers are out of date.
+
 ## Controls
 
 | Input | Action |
 |---|---|
 | W A S D or arrow keys | Move |
 | Mouse | Look around |
-| Left click | Capture the mouse (if it was released) |
-| Esc | Release the mouse |
-| R | Play again (on the victory screen) |
+| Esc | Pause |
+| Tab | Switch rules on and off (for playtesting) |
+| R | Play again (on the end screens) |
 
 ## Rules
 
-1. **Don't stop.** Stand still for 2 seconds and you are teleported back to START. A red "DON'T STOP!" overlay with a countdown warns you first. The timer starts with your first step, so waiting at START is safe.
-2. **Don't look back.** Purple walls move only after you have seen them and they are behind you. One-way gates close after you walk through them. Toggle walls (Level 2) flip open or closed each time they end up behind you.
-3. **Dead ends are traps.** If you get boxed in, stand still for 2 seconds. You go back to START and every purple wall resets.
+1. **Don't stop.** Stand still for 2 seconds and you lose a life and go back to the start. The timer begins with your first step.
+2. **Don't look back.** Purple walls move only after you've seen them and they're behind you.
+3. **Watch the Watcher.** It chases you, but only while you can't see it. If it catches you, you lose a life.
 
-**Goal:** reach the glowing cyan Finish Portal. Level 1 (tutorial) leads to Level 2 (high chaos), then the victory screen.
+You have 3 lives per level. Reach the glowing portal to finish.
 
-## How to run
-
-**Playable build (macOS)**
-1. Unzip `Submission/Prototype/SprintOrShift-macOS.zip`.
-2. Right-click `SprintOrShift.app` and choose **Open**. The app is not signed, so macOS asks for confirmation the first time.
-
-**Unity project**
-1. Clone this repository, then in Unity Hub choose **Add > Add project from disk** and select the repository folder.
-2. Open it with Unity 6000.4.0f1 (any Unity 6 version with URP should also work).
-3. Open `Assets/Scenes/Level1.unity` and press **Play**.
-
-The scene setup, Inspector fields and script walkthrough are in [SETUP_GUIDE.md](SETUP_GUIDE.md).
+**Levels:** Level 1 (the office), then the Hotel, then Hell. `Level2` (Neon Rain) and `Level3` (Deep End) are still in the project but not part of the run. To play one, open its scene and press Play.
 
 ## Submission contents
 
 | Item | Location |
 |---|---|
 | Game Design Document | `Submission/GDD/Sprint_or_Shift_GDD.pdf` |
-| Playable prototype | `Submission/Prototype/SprintOrShift-macOS.zip` and this repository (Unity project) |
+| Playable prototype | `Submission/Prototype/SprintOrShift-macOS.zip` (the first version, with two levels) and this repository (current version) |
 | Screenshots | `Submission/Screenshots/` |
 | Diagrams (level maps, core loop, wall logic, MDA) | `Submission/Diagrams/` |
 | MDA analysis | `Submission/MDA_Analysis.docx` (also in the GDD) |
@@ -53,12 +88,6 @@ The scene setup, Inspector fields and script walkthrough are in [SETUP_GUIDE.md]
 | Credits and sources | `Submission/Credits.docx` |
 | README with controls and instructions | this file |
 
-## Scope
-
-**Implemented:** first-person movement and mouse look, the 2-second stillness teleport with a warning overlay, line-of-sight wall shifting (one-way gates and toggle walls), wall reset on teleport, two levels, finish portal, level transitions, victory screen, glowing signs, bloom and fog.
-
-**Planned (not implemented yet):** sound and music, main and pause menus, an in-game sensitivity setting, a run timer with best times, a third level, gamepad support and a Windows build.
-
 ## Credits
 
-Built with Unity 6, URP, TextMeshPro and the Input System. No third-party art or audio. Code was written with AI assistance from Claude Code (Anthropic). Full list in `Submission/Credits.docx`.
+Built with Unity 6, URP, TextMeshPro and the Input System. Sound effects by Kenney and music by Joth, all CC0; the full list is in `Assets/Audio/CREDITS.txt`. The other sounds and all the textures are generated by our editor scripts. Code was written with AI assistance from Claude Code (Anthropic).

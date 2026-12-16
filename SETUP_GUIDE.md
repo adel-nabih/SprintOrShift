@@ -32,9 +32,13 @@ Both levels are already in **Build Profiles → Scene List** (Level1 = index 0, 
 ```
 Assets/
 ├── Scripts/
-│   ├── FirstPersonController.cs   movement, mouse look, stillness rule, portal trigger
-│   ├── DynamicMazeWall.cs         "don't look back" wall shifting
-│   └── GameManager.cs             spawn point, UI, level flow
+│   ├── Core/      the 6 scripts that make the game (start here)
+│   ├── Watcher/   its sound, face, light drain and jumpscare
+│   ├── Player/    running, light, footprints, breathing
+│   ├── Effects/   camera, screen and light effects
+│   ├── Audio/     music and sound effects
+│   ├── UI/        menus, HUD, settings
+│   └── Level/     themes, signs, scene loading, water and lava
 ├── Editor/
 │   ├── SprintOrShiftLevelBuilder.cs   (optional) rebuilds both scenes from text layouts
 │   └── SubmissionTools.cs             (optional) captures submission screenshots, builds the macOS app
@@ -43,7 +47,7 @@ Assets/
 └── Settings/    URP assets + SprintOrShiftVolume (bloom, vignette)
 ```
 
-The three runtime scripts depend on each other in only one way: the player and the walls call `GameManager.Instance`.
+See `CODE_MAP.md` for what each script does and how the core ones connect.
 
 ---
 

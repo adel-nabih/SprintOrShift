@@ -1,0 +1,18 @@
+Sprint or Shift - audio sources (all CC0 / public domain, no attribution required)
+
+Sound effects (Assets/Audio/SFX)
+  Kenney - "Impact Sounds"     https://kenney.nl/assets/impact-sounds     (CC0)
+  Kenney - "Interface Sounds"  https://kenney.nl/assets/interface-sounds  (CC0)
+
+Music (Assets/Audio/Music)
+  Joth - "Ambience Pack 1 -- Sci Fi Horror"
+  https://opengameart.org/content/ambience-pack-1-sci-fi-horror (CC0)
+    The Surreal Truth                 - main menu
+    Infestation in the Control Room   - Level 1, Night Shift
+    The Depths of Hell                - Hell (was Neon Rain)
+    Final Captain's Log               - The Hotel
+    Cage of the Cryptid               - Level 3, Deep End
+
+Generated in the project (Assets/Audio/Generated, made by Assets/Editor/SoundSynth.cs)
+  heartbeat, breath_in, breath_out, whoosh, scrape_loop, rain_loop, hum_loop,
+  freeze, splash_1-3, pool_loop, stomp, growl_loop, hotel_loop, hell_loop
